@@ -4,7 +4,9 @@
     {
         static void Main(string[] args)
         {
-            Console.WriteLine("Hello, World!");
+            Console.WriteLine("Hello, COMP003!");
+            Console.WriteLine("Hello Adrian Barajas");
+
         }
     }
 }
